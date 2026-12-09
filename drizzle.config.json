@@ -2,6 +2,6 @@
   "dialect": "postgresql",
   "schema": "./src/db/schema.ts",
   "dbCredentials": {
-    "url": "postgresql://postgres:postgres@127.0.0.1:5432/app_db"
+    "url": "postgresql://dynamic_engine_user:0nL7epP4MJroGAumGv3r47bjbpFHZdqA@dpg-dccehplbedkc73du4am0-a/dynamic_engine"
   }
 }
